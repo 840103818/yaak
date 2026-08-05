@@ -10,7 +10,7 @@
     "build:clean": "rimraf ./pkg/.gitignore"
   },
   "devDependencies": {
-    "wasm-pack": "^0.13.1",
+    "wasm-pack": "^0.15.0",
     "rimraf": "^6.1.2"
   }
 }
